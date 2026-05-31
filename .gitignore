@@ -1,0 +1,121 @@
+# ==========================
+# macOS
+# ==========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+.history/
+
+# ==========================
+# IntelliJ / JetBrains
+# ==========================
+.idea/
+*.iml
+
+# ==========================
+# Logs
+# ==========================
+*.log
+logs/
+nohup.out
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Cassandra Data
+# ==========================
+data/
+cassandra-data/
+backup/
+snapshots/
+
+# Cassandra SSTables
+*.db
+*.crc32
+*.digest
+*.txt.tmp
+
+# ==========================
+# Docker
+# ==========================
+docker-data/
+docker-volumes/
+
+# ==========================
+# Prometheus
+# ==========================
+prometheus/data/
+prometheus/*.db
+
+# ==========================
+# Grafana
+# ==========================
+grafana/data/
+grafana/plugins/
+
+# ==========================
+# Terraform
+# ==========================
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+
+# ==========================
+# Kubernetes
+# ==========================
+*.kubeconfig
+
+# ==========================
+# AWS
+# ==========================
+.aws/
+aws-credentials
+
+# ==========================
+# Backup Archives
+# ==========================
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# ==========================
+# Temporary Files
+# ==========================
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+
+# ==========================
+# Node.js
+# ==========================
+node_modules/
+
+# ==========================
+# Generated Reports
+# ==========================
+reports/
+exports/
